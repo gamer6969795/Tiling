@@ -1,0 +1,4 @@
+f8e0e0: 55x54 tiling 4-colorable True | corner 10x10: 3 colors impossible True, 4 colors possible True | heights 1..9 states [1, 1, 5, 4, 9, 25, 15, 47, 119] | band 9: IMPOSSIBLE states=1275
+fefe80: 30x30 tiling 4-colorable True | corner 12x12: 3 colors impossible True, 4 colors possible True | heights 1..14 states [1, 1, 4, 4, 6, 15, 46, 35, 139, 96, 271, 478, 1132, 2890] | band 15: IMPOSSIBLE states=370860
+fefe8080c0: 12x12 tiling 4-colorable True | corner 11x11: 3 colors impossible True, 4 colors possible True | heights 1..10 states [1, 1, 1, 1, 4, 4, 14, 9, 22, 26] | band 11: IMPOSSIBLE states=1305
+ALL OK

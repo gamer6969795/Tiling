@@ -17,4 +17,8 @@ Computer-assisted results on open problems from the [Rectifiable Polyominoes](ht
 
 The proofs are exhaustive computer searches, not formalized in a proof assistant. [PROOF.md](rectifiable-16/PROOF.md) has the argument and the commands to rerun it; [verify16.log](rectifiable-16/verify16.log) is the output of a full run.
 
+## [Three pieces that need four colors](four-colors/PROOF.md)
+
+**Fewest colors is 4** for `f8e0e0`, `fefe80` and `fefe8080c0`: 3 colors are impossible in every rectangle.
+
 The code and proofs were written with Claude.
