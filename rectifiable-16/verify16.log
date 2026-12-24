@@ -1,0 +1,19 @@
+PART 1: fewest colors = 3
+f040 3-colored tiling 10x10 | band height 3 IMPOSSIBLE states=26 | strips 1..2 [1, 3] OK
+e0c040 3-colored tiling 12x13 | band height 3 IMPOSSIBLE states=20 | strips 1..2 [1, 1] OK
+f060 3-colored tiling 12x12 | band height 3 IMPOSSIBLE states=5 | strips 1..2 [1, 2] OK
+f8f020 3-colored tiling 5x8 | band height 4 IMPOSSIBLE states=21 | strips 1..3 [1, 1, 3] OK
+f0f8c080 3-colored tiling 12x12 | band height 5 IMPOSSIBLE states=34 | strips 1..4 [1, 1, 1, 3] OK
+f8fc80 3-colored tiling 12x12 | band height 6 IMPOSSIBLE states=44 | strips 1..5 [1, 1, 3, 3, 6] OK
+ff7e3c18 3-colored tiling 10x8 | band height 5 IMPOSSIBLE states=5 | strips 1..4 [1, 1, 1, 2] OK
+fffefc1810 3-colored tiling 12x8 | band height 6 IMPOSSIBLE states=16 | strips 1..5 [1, 1, 1, 1, 3] OK
+xff00.ff80.c000.8000 3-colored tiling 16x20 | band height 9 IMPOSSIBLE states=73 | strips 1..8 [1, 1, 1, 3, 3, 4, 5, 11] OK
+xff80.7e00.7800.2000 3-colored tiling 20x10 | band height 3 IMPOSSIBLE states=16 | strips 1..2 [1, 1] OK
+xffc0.ff80.3f00.3e00.0c00.0800 3-colored tiling 11x12 | band height 7 IMPOSSIBLE states=41 | strips 1..6 [1, 1, 1, 1, 1, 3] OK
+xfff0.ffe0.3fc0.3f80.0f00.0e00 3-colored tiling 12x15 | band height 7 IMPOSSIBLE states=11 | strips 1..6 [1, 1, 1, 1, 1, 3] OK
+PART 2: orders
+xfff8.fffc.8000 n=28: 70 rectangles with fewer than 16 copies: SAT rules out all; second program agrees on 70, undecided []; tiling at 16 copies: [(28, 16)]
+xffff80.ffffc0.800000 n=36: 133 rectangles with fewer than 20 copies: SAT rules out all; second program agrees on 133, undecided []; tiling at 20 copies: [(36, 20)]
+xfffff8.fffffc.800000 n=44: 121 rectangles with fewer than 24 copies: SAT rules out all; second program agrees on 121, undecided []; tiling at 24 copies: [(44, 24)]
+xffffff80.ffffffc0.80000000 n=52: 154 rectangles with fewer than 28 copies: SAT rules out all; second program agrees on 154, undecided []; tiling at 28 copies: [(52, 28)]
+ALL OK
