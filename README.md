@@ -25,4 +25,8 @@ The proofs are exhaustive computer searches, not formalized in a proof assistant
 
 `fcc0c0c0`, `xfff0.8000.8000`, `xff80.e000.e000`, `xfff8.8000.8000`, `xfffc.8000.8000` and `xfffe.8000.8000` tile no rectangle of any size.
 
+## In progress
+
+[Notes on `fcfec080`](in-progress/fcfec080/NOTES.md): a possible proof that it tiles no rectangle. Not finished.
+
 The code and proofs were written with Claude.
