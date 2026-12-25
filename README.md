@@ -21,4 +21,8 @@ The proofs are exhaustive computer searches, not formalized in a proof assistant
 
 **Fewest colors is 4** for `f8e0e0`, `fefe80`, `fefe8080c0` and `fcf0f0`: 3 colors are impossible in every rectangle.
 
+## [Six pieces that tile no rectangle](no-rectangle/PROOF.md)
+
+`fcc0c0c0`, `xfff0.8000.8000`, `xff80.e000.e000`, `xfff8.8000.8000`, `xfffc.8000.8000` and `xfffe.8000.8000` tile no rectangle of any size.
+
 The code and proofs were written with Claude.

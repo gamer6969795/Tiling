@@ -1,0 +1,7 @@
+fcc0c0c0: corner 20x20 {'cadical195': 'UNSAT', 'glucose4': 'UNSAT', 'minisat22': 'UNSAT'} | heights 1..19 impossible at every width: True | all-widths automaton: EMPTY row=10 | PROVED
+xfff0.8000.8000: corner 14x14 {'cadical195': 'UNSAT', 'glucose4': 'UNSAT', 'minisat22': 'UNSAT'} | heights 1..13 impossible at every width: True | all-widths automaton: EMPTY row=4 | PROVED
+xff80.e000.e000: corner 19x19 {'cadical195': 'UNSAT', 'glucose4': 'UNSAT', 'minisat22': 'UNSAT'} | heights 1..18 impossible at every width: True | all-widths automaton: not finished | PROVED
+xfff8.8000.8000: corner 16x16 {'cadical195': 'UNSAT', 'glucose4': 'UNSAT', 'minisat22': 'UNSAT'} | heights 1..15 impossible at every width: True | all-widths automaton: EMPTY row=4 | PROVED
+xfffc.8000.8000: corner 17x17 {'cadical195': 'UNSAT', 'glucose4': 'UNSAT', 'minisat22': 'UNSAT'} | heights 1..16 impossible at every width: True | all-widths automaton: EMPTY row=4 | PROVED
+xfffe.8000.8000: corner 18x18 {'cadical195': 'UNSAT', 'glucose4': 'UNSAT', 'minisat22': 'UNSAT'} | heights 1..17 impossible at every width: True | all-widths automaton: EMPTY row=4 | PROVED
+ALL OK
