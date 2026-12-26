@@ -1,0 +1,29 @@
+No tiling with 2 colors:
+  f040 EMPTY row=2
+  e0c040 EMPTY row=3
+  f060 EMPTY row=3
+  f8f020 EMPTY row=4
+  f0f8c080 EMPTY row=3
+  f8fc80 EMPTY row=3
+  ff7e3c18 EMPTY row=5
+  fffefc1810 EMPTY row=6
+  xff00.ff80.c000.8000 EMPTY row=3
+  xff80.7e00.7800.2000 EMPTY row=3
+  xffc0.ff80.3f00.3e00.0c00.0800 EMPTY row=6
+  xfff0.ffe0.3fc0.3f80.0f00.0e00 EMPTY row=7
+No tiling with 3 colors:
+  f8e0e0 EMPTY row=8
+  fefe80 EMPTY row=12
+  fefe8080c0 EMPTY row=6
+  fcf0f0 EMPTY row=5
+Controls, 3-colored rectangles exist:
+  f060 RECTANGLE 6 x 4
+  f8f020 RECTANGLE 8 x 5
+  f0f8c080 RECTANGLE 12 x 8
+  f8fc80 RECTANGLE 12 x 8
+  f040 RECTANGLE 10 x 5
+  xff00.ff80.c000.8000 RECTANGLE 20 x 16
+  xff80.7e00.7800.2000 RECTANGLE 20 x 10
+  fffefc1810 RECTANGLE 12 x 8
+  ff7e3c18 RECTANGLE 10 x 8
+ALL OK
